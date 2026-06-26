@@ -1,0 +1,142 @@
+[
+  {
+    "id": "neo-tokyo-2099",
+    "title": "NEO-TOKYO: NEURAL EXTINCTION",
+    "description": "In the neon-drenched corridors of Neo-Tokyo, a renegade deck-runner uncovers a corporate neural virus threatening to delete the memories of civilization. To stop it, they must jack into the Forbidden Core and face a hyper-intelligent AI entity.",
+    "thumbnail": "https://images.unsplash.com/photo-1545239351-ef35f43d514b?auto=format&fit=crop&w=800&q=80",
+    "category": "Movies",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "downloadUrl": "#",
+    "rating": 4.8,
+    "releaseYear": "2099",
+    "fileSize": "4.2 GB",
+    "developerOrStudio": "Aetheria Pictures",
+    "isFeatured": true,
+    "tags": [
+      "Cyberpunk",
+      "Neo-Tokyo",
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "synth-rider",
+    "title": "SYNTH-RIDER: CYBER HIGHERS",
+    "description": "Across the endless neon expressways of Kepler Prime, a synthetic courier delivers illegal cybernetic memory shards. When one delivery contains a state secret, they become targets of the planetary defense grid.",
+    "thumbnail": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=80",
+    "category": "Series",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "downloadUrl": "#",
+    "rating": 4.6,
+    "releaseYear": "2026",
+    "fileSize": "1.8 GB / Episode",
+    "developerOrStudio": "Neon-Drift Laboratories",
+    "isFeatured": true,
+    "tags": [
+      "Synthwave",
+      "Neon",
+      "Race",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "cyber-metropolis",
+    "title": "CYBER METROPOLIS: CORRUPT CODES",
+    "description": "A stellar english blockbusting sci-fi thriller detailing a corporate conspiracy inside an AI tower. A security specialist accidentally detects a rogue routine that has hijacked the city's life-support mainframes.",
+    "thumbnail": "https://images.unsplash.com/photo-1515621061946-eff1c2a352bd?auto=format&fit=crop&w=800&q=80",
+    "category": "Hollywood",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "downloadUrl": "#",
+    "rating": 4.5,
+    "releaseYear": "2025",
+    "fileSize": "3.6 GB",
+    "developerOrStudio": "Metro-Grid Studios",
+    "isFeatured": false,
+    "tags": [
+      "AI Conspiracy",
+      "Thriller",
+      "Intense",
+      "Action"
+    ]
+  },
+  {
+    "id": "dumyara-awakening",
+    "title": "DUMYARA: DIGITAL REBEL",
+    "description": "In the glowing sprawl of Future New Delhi, a cybernetically-enhanced warrior triggers an uprising against totalitarian network overlords. Bringing together ancient code-chants and futuristic high-speed plasma blades.",
+    "thumbnail": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=80",
+    "category": "Bollywood",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "downloadUrl": "#",
+    "rating": 4.9,
+    "releaseYear": "2026",
+    "fileSize": "5.1 GB",
+    "developerOrStudio": "Chakra Cyberscapes",
+    "isFeatured": false,
+    "tags": [
+      "Epic",
+      "Revolution",
+      "Cyborg",
+      "Futuristic"
+    ]
+  },
+  {
+    "id": "hacking-the-system",
+    "title": "TERMINAL DECRYPT: UNDERGROUND HACKING",
+    "description": "An elite security expert takes you deep into the underground world of hardware hacking. Learn real-time buffer overflows, logic board bypasses, and decrypting classified firmware packages safely in simulated zones.",
+    "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    "category": "Computer-Tech",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "downloadUrl": "#",
+    "rating": 4.7,
+    "releaseYear": "2026",
+    "fileSize": "820 MB",
+    "developerOrStudio": "Black Hat Academics",
+    "isFeatured": false,
+    "tags": [
+      "Cybersecurity",
+      "Terminal",
+      "Datacenter",
+      "Hardware"
+    ]
+  },
+  {
+    "id": "quantum-os-v4",
+    "title": "QUANTUM OS: DECENTRALIZED WORKSTATION",
+    "description": "The ultimate decentralized workspace environment application. Features sandboxed compiler modules, built-in SSH encryptors with custom visual flows, neural node overclocks, and beautiful vintage HUD widgets.",
+    "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
+    "category": "PC-Apps",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "downloadUrl": "#",
+    "rating": 4.9,
+    "releaseYear": "2026",
+    "fileSize": "154 MB (ZIP)",
+    "developerOrStudio": "BJU-Core Systems",
+    "isFeatured": false,
+    "tags": [
+      "Workspace",
+      "Terminal",
+      "Developer",
+      "HUD"
+    ]
+  },
+  {
+    "id": "neural-link-mobile",
+    "title": "NEURAL-GRID: HOLOGRAPHIC VIEW",
+    "description": "Track, debug, and monitor server grids globally from your Android device. Connects seamlessly with VR headsets to render network telemetry in gorgeous real-time 3D neon charts.",
+    "thumbnail": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "category": "Android-Apps",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "downloadUrl": "#",
+    "rating": 4.4,
+    "releaseYear": "2026",
+    "fileSize": "45 MB (APK)",
+    "developerOrStudio": "Hyperwave Mobile Co",
+    "isFeatured": false,
+    "tags": [
+      "Diagnostic",
+      "Network",
+      "Mobile",
+      "Hologram"
+    ]
+  }
+]

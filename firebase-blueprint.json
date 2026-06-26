@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "MediaEntry": {
+      "title": "MediaEntry",
+      "description": "A media catalog entry containing video meta details",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "thumbnail": { "type": "string" },
+        "category": { "type": "string" },
+        "videoUrl": { "type": "string" },
+        "downloadUrl": { "type": "string" },
+        "rating": { "type": "number" },
+        "releaseYear": { "type": "string" },
+        "fileSize": { "type": "string" },
+        "developerOrStudio": { "type": "string" },
+        "isFeatured": { "type": "boolean" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["id", "title", "videoUrl", "category"]
+    },
+    "CloudComment": {
+      "title": "CloudComment",
+      "description": "A video comment stored in the cloud",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "mediaId": { "type": "string" },
+        "userName": { "type": "string" },
+        "text": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["id", "mediaId", "userName", "text"]
+    }
+  },
+  "firestore": {
+    "media_entries/{id}": {
+      "schema": "MediaEntry",
+      "description": "The main catalog of media items"
+    },
+    "comments/{id}": {
+      "schema": "CloudComment",
+      "description": "User feedback comments on media items"
+    }
+  }
+}
